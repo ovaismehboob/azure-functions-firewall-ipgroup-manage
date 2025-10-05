@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage__accountName": "YOUR_STORAGE_ACCOUNT_NAME",
+    "AzureWebJobsStorage__credential": "azurecli",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "YOUR_STORAGE_ACCOUNT_STORAGE__accountName": "YOUR_STORAGE_ACCOUNT_NAME",
+    "YOUR_STORAGE_ACCOUNT_STORAGE__credential": "azurecli",
+    "AzureWebJobsSecretStorageType": "Files",
+    "FirewallSettingsSubscriptionId": "YOUR_SUBSCRIPTION_ID",
+    "FirewallSettingsResourceGroupName": "YOUR_RESOURCE_GROUP_NAME",
+    "FirewallSettingsIpGroupName": "allowed-ips",
+    "FirewallSettingsLocation": "YOUR_AZURE_REGION"
+  }
+}

@@ -1,0 +1,35 @@
+# Azure Functions Core - compatible versions
+azure-functions>=1.18.0,<2.0.0
+
+# Azure SDK packages for authentication and resource management
+azure-identity>=1.15.0
+azure-mgmt-network>=25.0.0
+azure-mgmt-core>=1.4.0
+
+# Storage blob support (for blob triggers)
+azure-storage-blob>=12.19.0
+
+# Azure core packages
+azure-core>=1.29.0
+
+# Logging and utilities (usually included with Python but explicit for Azure Functions)
+requests>=2.31.0
+
+# Compatible gRPC version for Windows
+grpcio>=1.60.0 Core
+azure-functions>=1.18.0
+azure-functions-worker
+
+# Azure SDK packages for authentication and resource management
+azure-identity>=1.15.0
+azure-mgmt-network>=25.0.0
+azure-mgmt-core>=1.4.0
+
+# Storage blob support (for blob triggers)
+azure-storage-blob>=12.19.0
+
+# Additional Azure core packages
+azure-core>=1.29.0
+
+# Logging and utilities (usually included with Python but explicit for Azure Functions)
+requests>=2.31.0
